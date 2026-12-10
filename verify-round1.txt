@@ -1,0 +1,13 @@
+[PASS] main.py exists
+[PASS] no network/subprocess/eval tokens in main.py — clean
+[PASS] stdlib-only imports — imports: ['pathlib']
+[PASS] deterministic: two runs byte-identical — sha256 f2df875376e9ba4f
+[PASS] output is valid UTF-8
+[PASS] output is exactly the expected line — 132 chars
+[PASS] length 1-160 characters — 132 chars
+[PASS] single line (no newline/CR)
+[PASS] no trailing newline
+[PASS] not only whitespace
+[PASS] byte size matches expected — 134 bytes
+
+ALL CHECKS PASSED
